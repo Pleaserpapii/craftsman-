@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Craftsman Construction Group</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins', sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f172a;
+color:#f1f5f9;
+}
+
+/* HEADER */
+header{
+background:#111827;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+header img{
+height:60px;
+}
+
+nav a{
+color:#fff;
+margin-left:25px;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#fbbf24;
+}
+
+/* HERO */
+.hero{
+height:90vh;
+background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+url('https://images.unsplash.com/photo-1581091870627-3e7e7c6e98d4') center/cover no-repeat;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:700px;
+margin-bottom:30px;
+color:#cbd5e1;
+}
+
+.btn{
+background:#fbbf24;
+color:#000;
+padding:12px 25px;
+text-decoration:none;
+border-radius:30px;
+font-weight:600;
+transition:0.3s;
+display:inline-block;
+}
+
+.btn:hover{
+background:#f59e0b;
+}
+
+/* SECTIONS */
+section{
+padding:80px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:50px;
+font-size:32px;
+}
+
+/* SERVICES */
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+}
+
+.service-card{
+background:#1e293b;
+border-radius:10px;
+overflow:hidden;
+transition:0.3s;
+}
+
+.service-card:hover{
+transform:translateY(-10px);
+}
+
+.service-card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.service-card div{
+padding:20px;
+}
+
+/* QUOTE FORM */
+form{
+background:#1e293b;
+padding:40px;
+border-radius:10px;
+}
+
+form input, form textarea, form select{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:none;
+border-radius:5px;
+}
+
+form button{
+width:100%;
+}
+
+/* FOOTER */
+footer{
+background:#111827;
+text-align:center;
+padding:20px;
+margin-top:50px;
+}
+
+/* WHATSAPP BUTTON */
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 4px 10px rgba(0,0,0,0.3);
+z-index:1000;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<img src="logo.jpg" alt="Craftsman Logo">
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#quote">Get Quote</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Craftsman Construction Group</h1>
+<p>Specialists in Solar Installations, Roofing, Tiling, Painting & Welding. 
+Quality workmanship. Reliable service. Guaranteed satisfaction.</p>
+<a href="#quote" class="btn">Request a Quote</a>
+</section>
+
+<section id="about">
+<h2 class="section-title">About Us</h2>
+<p style="text-align:center; max-width:800px; margin:auto; color:#cbd5e1;">
+We deliver professional construction solutions with precision and durability.
+From solar energy systems to roofing and custom welding,
+Craftsman Construction Group is committed to excellence in every project.
+</p>
+</section>
+
+<section id="services">
+<h2 class="section-title">Our Services</h2>
+<div class="services">
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231">
+<div>
+<h3>Solar Installations</h3>
+<p>Efficient and professional solar system installation.</p>
+</div>
+</div>
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+<div>
+<h3>Roofing</h3>
+<p>Roof repairs, replacements and new installations.</p>
+</div>
+</div>
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952">
+<div>
+<h3>Tiling</h3>
+<p>High precision wall and floor tiling solutions.</p>
+</div>
+</div>
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1598300053653-8d48b42a6b4d">
+<div>
+<h3>Painting</h3>
+<p>Interior and exterior premium painting services.</p>
+</div>
+</div>
+
+<div class="service-card">
+<img src="https://images.unsplash.com/photo-1581090700227-1e8b8e0e7a8e">
+<div>
+<h3>Welding</h3>
+<p>Custom metal fabrication and welding services.</p>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="quote">
+<h2 class="section-title">Request a Quotation</h2>
+
+<form action="https://formsubmit.co/YOUR-EMAIL@gmail.com" method="POST">
+<input type="text" name="name" placeholder="Full Name" required>
+<input type="email" name="email" placeholder="Email Address" required>
+<input type="tel" name="phone" placeholder="Phone Number" required>
+
+<select name="service" required>
+<option value="">Select Service</option>
+<option>Solar Installation</option>
+<option>Roofing</option>
+<option>Tiling</option>
+<option>Painting</option>
+<option>Welding</option>
+</select>
+
+<textarea name="details" rows="5" placeholder="Project Details" required></textarea>
+
+<button type="submit" class="btn">Submit Request</button>
+</form>
+
+</section>
+
+<footer>
+<p>© 2026 Craftsman Construction Group. All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/263710551624" target="_blank">
+Chat on WhatsApp
+</a>
+
+</body>
+</html>
